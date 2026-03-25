@@ -1,15 +1,21 @@
 # tsuruga-akiya
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A project that scrapes data from the "Tsuruga Vacant Housing Information Site - Tsuruga Vacant Housing Bank" and provides a CSV file and map visualization.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
-- Scrapes property data from the "Tsuruga Vacant Housing Information Site"
-- Generates a CSV file with property details such as address, price, size, and more
-- Provides a map visualization of the properties
+**Live demo**: https://code4fukui.github.io/tsuruga-akiya/
 
-## Data / API
-This project uses data from the "Tsuruga Vacant Housing Information Site" (https://tsuruga-akiya.jp/) which is scraped using the provided `scrape.js` script.
+## Technology Stack
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/tsuruga-akiya/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
